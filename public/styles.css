@@ -1,0 +1,71 @@
+:root {
+  --bg: #0b1118;
+  --card: #111822;
+  --fg: #f5f7fa;
+  --muted: #9daab6;
+  --border: #1e2a38;
+  --accent: #3ea8ff;
+  --ok: #3ecf8e;
+  --err: #ff6b6b;
+  --radius: 10px;
+}
+
+* { box-sizing: border-box; }
+html, body { background: var(--bg); color: var(--fg); margin: 0; font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; }
+.topbar { background: #0f1722; border-bottom: 1px solid var(--border); padding: 12px 16px; }
+.brand { font-weight: 700; font-size: 18px; }
+
+.container { max-width: 880px; margin: 24px auto; padding: 0 16px; }
+.card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px; margin-bottom: 16px; }
+
+label { color: var(--muted); font-size: 14px; display:block; margin-bottom: 6px; }
+input[type=text], textarea {
+  width: 100%; background: #0f1620; border: 1px solid var(--border);
+  color: var(--fg); border-radius: var(--radius); padding: 10px; font-size: 14px;
+}
+textarea { min-height: 140px; resize: vertical; }
+.mt { margin-top: 12px; }
+
+.actions { text-align: right; margin-top: 12px; }
+button { background: var(--accent); border: 0; color: #fff; padding: 10px 16px; border-radius: var(--radius); font-weight: 700; cursor: pointer; }
+button:disabled { opacity: .6; cursor: not-allowed; }
+
+.hidden { display: none; }
+
+.tickets { list-style: none; padding: 0; margin: 0; }
+.tickets li { padding: 10px 12px; border: 1px solid var(--border); border-radius: 8px; margin-bottom: 8px; background: #0f1620; }
+.tickets li .meta { color: var(--muted); font-size: 12px; }
+
+#resultsList { list-style: none; padding: 0; margin: 0; }
+#resultsList li { padding: 10px 12px; border: 1px solid var(--border); border-radius: 8px; margin-bottom: 8px; background: #0f1620; }
+#resultsList li a { color: var(--ok); font-weight: 700; text-decoration: none; }
+#resultsList li .err { color: var(--err); }
+
+body {
+  font-family: Inter, sans-serif;
+  background: #f4f5f7;
+  margin: 0;
+  padding: 2rem;
+  color: #172b4d;
+}
+header h1 { color: #0052cc; }
+button {
+  background: #0052cc;
+  color: white;
+  border: none;
+  padding: 0.6rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+button:disabled { opacity: 0.6; cursor: wait; }
+section { margin-top: 2rem; }
+ul { list-style: none; padding: 0; }
+li {
+  background: white;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.meta { font-size: 0.85rem; color: #555; margin-top: 4px; }
+.hidden { display: none; }

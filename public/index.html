@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jira AutoTicket Creator</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/ui/styles.css" />
+  <script src="/ui/app.js"></script>
+
+</head>
+<body>
+  <header>
+    <h1>🧠 Jira AutoTicket Creator</h1>
+    <p>Enter your Jira project key and describe the task. AI will decide ticket type, priority, and create it automatically.</p>
+  </header>
+
+  <section class="form-section">
+    <label>Project Key</label>
+    <input id="projectKey" type="text" placeholder="e.g. SCRUM" />
+
+    <label>Description</label>
+    <textarea id="inputText" rows="8" placeholder="Describe the requirement or issue..."></textarea>
+
+    <button id="generateBtn">🪄 Generate & Create</button>
+  </section>
+
+  <section id="preview" class="hidden">
+    <h2>Preview</h2>
+    <ul id="ticketsList"></ul>
+  </section>
+
+  <section id="results" class="hidden">
+    <h2>Results</h2>
+    <ul id="resultsList"></ul>
+  </section>
+
+  <script src="/app.js"></script>
+</body>
+</html>
